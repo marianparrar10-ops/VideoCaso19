@@ -1,0 +1,42 @@
+{
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": "S01",
+      "file": "audio/vo/S01.wav",
+      "durationMs": 14886,
+      "durationInFrames": 488,
+      "caption": null
+    },
+    {
+      "id": "S02",
+      "file": "audio/vo/S02.wav",
+      "durationMs": 18985,
+      "durationInFrames": 611,
+      "caption": null
+    },
+    {
+      "id": "S03",
+      "file": "audio/vo/S03.wav",
+      "durationMs": 32280,
+      "durationInFrames": 1009,
+      "caption": null
+    },
+    {
+      "id": "S04",
+      "file": "audio/vo/S04.wav",
+      "durationMs": 36565,
+      "durationInFrames": 1138,
+      "caption": null
+    },
+    {
+      "id": "S05",
+      "file": "audio/vo/S05.wav",
+      "durationMs": 29410,
+      "durationInFrames": 923,
+      "caption": null
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "scene": "S01",
+    "text": "Caso diecinueve: caída por una baldosa de piso técnico",
+    "startMs": 0,
+    "endMs": 3268
+  },
+  {
+    "scene": "S01",
+    "text": "mal encajada en un centro de datos. Durante una",
+    "startMs": 3268,
+    "endMs": 6535
+  },
+  {
+    "scene": "S01",
+    "text": "inspección del cableado subterráneo, una abertura sin protección se",
+    "startMs": 6535,
+    "endMs": 9803
+  },
+  {
+    "scene": "S01",
+    "text": "convirtió en un peligro para el equipo. ¿Qué falló",
+    "startMs": 9803,
+    "endMs": 13071
+  },
+  {
+    "scene": "S01",
+    "text": "y cómo se pudo prevenir?",
+    "startMs": 13071,
+    "endMs": 14886
+  },
+  {
+    "scene": "S02",
+    "text": "Mientras inspeccionaba el cableado bajo el piso elevado, un",
+    "startMs": 0,
+    "endMs": 3417
+  },
+  {
+    "scene": "S02",
+    "text": "técnico dejó parcialmente levantada una baldosa. No instaló conos",
+    "startMs": 3417,
+    "endMs": 6835
+  },
+  {
+    "scene": "S02",
+    "text": "ni barreras para advertir a los demás. Otro ingeniero",
+    "startMs": 6835,
+    "endMs": 10252
+  },
+  {
+    "scene": "S02",
+    "text": "retrocedió, pisó el borde inestable y hundió la pierna",
+    "startMs": 10252,
+    "endMs": 13669
+  },
+  {
+    "scene": "S02",
+    "text": "en un hueco de cuarenta centímetros. El resultado fue",
+    "startMs": 13669,
+    "endMs": 17086
+  },
+  {
+    "scene": "S02",
+    "text": "un esguince grave de rodilla.",
+    "startMs": 17086,
+    "endMs": 18985
+  },
+  {
+    "scene": "S03",
+    "text": "La causa inmediata fue la baldosa abierta e inestable,",
+    "startMs": 0,
+    "endMs": 3677
+  },
+  {
+    "scene": "S03",
+    "text": "junto con la ausencia de señalización y aislamiento del",
+    "startMs": 3677,
+    "endMs": 7355
+  },
+  {
+    "scene": "S03",
+    "text": "área. Al aplicar los cinco porqués, debemos investigar por",
+    "startMs": 7355,
+    "endMs": 11032
+  },
+  {
+    "scene": "S03",
+    "text": "qué quedó abierta, por qué no se delimitó, por",
+    "startMs": 11032,
+    "endMs": 14710
+  },
+  {
+    "scene": "S03",
+    "text": "qué el compañero no recibió aviso, qué procedimiento debía",
+    "startMs": 14710,
+    "endMs": 18387
+  },
+  {
+    "scene": "S03",
+    "text": "controlar la tarea y quién debía verificar el cierre.",
+    "startMs": 18387,
+    "endMs": 22065
+  },
+  {
+    "scene": "S03",
+    "text": "Como causas básicas por confirmar se consideran fallas de",
+    "startMs": 22065,
+    "endMs": 25742
+  },
+  {
+    "scene": "S03",
+    "text": "planificación, coordinación, procedimiento, capacitación o supervisión. La investigación debe",
+    "startMs": 25742,
+    "endMs": 29420
+  },
+  {
+    "scene": "S03",
+    "text": "comprobar cada hipótesis con evidencias y entrevistas.",
+    "startMs": 29420,
+    "endMs": 32280
+  },
+  {
+    "scene": "S04",
+    "text": "La primera acción es detener el trabajo, aislar el",
+    "startMs": 0,
+    "endMs": 3656
+  },
+  {
+    "scene": "S04",
+    "text": "hueco, prestar primeros auxilios y gestionar la valoración médica.",
+    "startMs": 3656,
+    "endMs": 7313
+  },
+  {
+    "scene": "S04",
+    "text": "Para prevenir otro evento, se debe proteger físicamente toda",
+    "startMs": 7313,
+    "endMs": 10970
+  },
+  {
+    "scene": "S04",
+    "text": "abertura con barreras o cubiertas resistentes, aplicar un procedimiento",
+    "startMs": 10970,
+    "endMs": 14626
+  },
+  {
+    "scene": "S04",
+    "text": "de apertura y cierre del piso técnico, instalar señalización",
+    "startMs": 14626,
+    "endMs": 18282
+  },
+  {
+    "scene": "S04",
+    "text": "visible, controlar el acceso y comunicar la tarea al",
+    "startMs": 18282,
+    "endMs": 21939
+  },
+  {
+    "scene": "S04",
+    "text": "equipo. El supervisor verifica el cierre y registra la",
+    "startMs": 21939,
+    "endMs": 25596
+  },
+  {
+    "scene": "S04",
+    "text": "inspección. El responsable de mantenimiento asegura el panel, y",
+    "startMs": 25596,
+    "endMs": 29252
+  },
+  {
+    "scene": "S04",
+    "text": "el responsable de seguridad y salud hace seguimiento. El",
+    "startMs": 29252,
+    "endMs": 32908
+  },
+  {
+    "scene": "S04",
+    "text": "calzado de seguridad complementa, pero nunca reemplaza estos controles.",
+    "startMs": 32908,
+    "endMs": 36565
+  },
+  {
+    "scene": "S05",
+    "text": "Una baldosa levantada no es un detalle menor: es",
+    "startMs": 0,
+    "endMs": 3483
+  },
+  {
+    "scene": "S05",
+    "text": "una abertura peligrosa. La prevención exige delimitar, comunicar, asegurar",
+    "startMs": 3483,
+    "endMs": 6966
+  },
+  {
+    "scene": "S05",
+    "text": "y verificar antes de permitir el paso. La Resolución",
+    "startMs": 6966,
+    "endMs": 10448
+  },
+  {
+    "scene": "S05",
+    "text": "mil cuatrocientos uno de dos mil siete orienta la",
+    "startMs": 10448,
+    "endMs": 13931
+  },
+  {
+    "scene": "S05",
+    "text": "investigación de incidentes y accidentes, y la Ley mil",
+    "startMs": 13931,
+    "endMs": 17414
+  },
+  {
+    "scene": "S05",
+    "text": "quinientos sesenta y dos de dos mil doce fortalece",
+    "startMs": 17414,
+    "endMs": 20897
+  },
+  {
+    "scene": "S05",
+    "text": "el Sistema General de Riesgos Laborales. En tecnología, cuidar",
+    "startMs": 20897,
+    "endMs": 24379
+  },
+  {
+    "scene": "S05",
+    "text": "a las personas también protege la continuidad del servicio.",
+    "startMs": 24379,
+    "endMs": 27862
+  },
+  {
+    "scene": "S05",
+    "text": "SST: primero la vida.",
+    "startMs": 27862,
+    "endMs": 29410
+  }
+]
