@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="180" viewBox="0 0 620 180">
+ <rect width="620" height="180" rx="28" fill="#123c2d"/>
+ <circle cx="91" cy="90" r="60" fill="#2b805e" stroke="#9de5b6" stroke-width="5"/>
+ <path d="M91 43 L128 58 L123 104 Q117 130 91 145 Q65 130 59 104 L54 58 Z" fill="#0a3427" stroke="#f3fff7" stroke-width="5"/>
+ <path d="M70 91 L85 106 L113 75" fill="none" stroke="#f3fff7" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="175" y="82" font-family="Arial,sans-serif" font-size="46" font-weight="800" fill="#ffffff">SST DIGITAL</text>
+ <text x="178" y="121" font-family="Arial,sans-serif" font-size="22" fill="#bfe9cd" letter-spacing="2">PREVENCIÓN Y BIENESTAR</text>
+</svg>
