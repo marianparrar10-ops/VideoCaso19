@@ -1,0 +1,3 @@
+Copia aquí la Skill maestra exacta suministrada por el instructor:
+.agents/skills/remotion-creative-cinema-studio/SKILL.md
+No se ha fabricado una SKILL.md sustituta.

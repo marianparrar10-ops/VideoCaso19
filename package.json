@@ -1,0 +1,24 @@
+{
+  "name": "video-caso-19-sst-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video educativo del Caso 19 SST: caída por baldosa de piso técnico mal encajada en datacenter.",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "check": "tsc --noEmit",
+    "render": "remotion render src/index.ts VideoFinal out/video-caso-19.mp4 --codec=h264 --crf=18 --pixelformat=yuv420p --audio-codec=aac --concurrency=2"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/captions": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/node": "^22.13.4",
+    "typescript": "^5.7.3"
+  }
+}
